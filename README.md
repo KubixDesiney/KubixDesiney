@@ -4,7 +4,7 @@
 <img src="./assets/hero.svg?v=4" width="100%" alt="Aziz Bargaoui — animated cybersecurity defender at a laptop, protected by a teal shield against red attack signals." />
 </p>
 
-<p align="center"><b>Cloud security &nbsp; / &nbsp; Systems engineering &nbsp; / &nbsp; Software development</b><br /><sub>Aziz Bargaoui · Tunisia · Building security measurement tools and connected applications.</sub></p>
+<p align="center"><b>Cloud security &nbsp; / &nbsp; Systems engineering &nbsp; / &nbsp; Software development</b><br /><sub>Aziz Bargaoui · Birmingham, UK · Building security measurement tools and connected applications.</sub></p>
 
 <p align="center">
 <a href="https://kubixdesiney.com"><img src="./assets/portfolio.svg" width="170" alt="Visit my portfolio" /></a>&nbsp;
